@@ -6,4 +6,4 @@
 * Loading other types of Touchstone files
 * Calibration using imperfect standards
 * Averaging of multiple readings
-** Statistical analysis of multiple readings
+* Statistical analysis of multiple readings
