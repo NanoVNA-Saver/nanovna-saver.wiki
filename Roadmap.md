@@ -1,1 +1,9 @@
-Feature requests and confirmed future features will go here
+# Features planned
+* TDR window, including a graph of TDR response
+* Mouse-control for markers
+* Fine-tuning markers using arrow keys
+* Readout of reference data for markers
+* Loading other types of Touchstone files
+* Calibration using imperfect standards
+* Averaging of multiple readings
+** Statistical analysis of multiple readings
