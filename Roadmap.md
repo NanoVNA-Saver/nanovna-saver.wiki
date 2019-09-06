@@ -7,3 +7,5 @@
 * Calibration using imperfect standards
 * Averaging of multiple readings
 * Statistical analysis of multiple readings
+* Dark mode for nighttime analysis
+* Saving of settings
