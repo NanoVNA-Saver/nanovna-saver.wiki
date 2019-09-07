@@ -8,4 +8,7 @@
 * Averaging of multiple readings
 * Statistical analysis of multiple readings
 * Dark mode for nighttime analysis
+* Customizable background/foreground colours
 * Saving of settings
+* Customizable scaling of charts
+* An option for lines between points
