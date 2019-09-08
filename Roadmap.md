@@ -8,10 +8,14 @@
 * Calibration using imperfect standards
 * Averaging of multiple readings
 * Statistical analysis of multiple readings
-* Dark mode for nighttime analysis
 * Customizable background/foreground colours
 * Saving of settings
 * Customizable scaling of charts
-* An option for lines between points
 * Unwrap option for phase chart, to go beyond +/- 180
 * A Beginner's Guide to the app
+
+## 0.0.7:
+* Dark mode for nighttime analysis
+* An option for lines between points
+* Loading other types of Touchstone files (kHz, MHz and GHz supported)
+* Mouse-control for markers (Smith chart and polar chart)
