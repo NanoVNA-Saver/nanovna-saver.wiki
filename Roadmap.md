@@ -5,7 +5,6 @@
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
 * Loading other types of Touchstone files
-* Calibration using imperfect standards
 * Averaging of multiple readings
 * Statistical analysis of multiple readings
 * Customizable background/foreground colours
@@ -19,3 +18,4 @@
 * An option for lines between points
 * Loading other types of Touchstone files (kHz, MHz and GHz supported)
 * Mouse-control for markers (Smith chart and polar chart)
+* Calibration using imperfect standards
