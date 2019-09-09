@@ -14,7 +14,8 @@
 
 ## 0.0.8
 * Saving of settings
-
+* Markers responsible for displaying themselves
+* Markers show the actual data point frequency
 ## 0.0.7:
 * Dark mode for nighttime analysis
 * An option for lines between points
