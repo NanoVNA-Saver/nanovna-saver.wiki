@@ -13,6 +13,10 @@
 * Complex impedance display curve ( R+jX : Two curves)
 * Complex impedance divided by omega ( to evaluate µ'r and µ''r on unknow ferrite material)
 * Quality factor display curves (X / R)
+* Automatic scaling of Polar Chart
+* Alternate interleaved multi-sweeping
+* Live sweeps
+* Live, interleaved sweeps
 
 ## 0.0.8
 * Saving of settings
