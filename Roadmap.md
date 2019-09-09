@@ -1,6 +1,5 @@
 # Features planned
 * TDR window, including a graph of TDR response
-* More cable types for TDR
 * Mouse-control for markers
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
@@ -19,6 +18,8 @@
 * Saving of settings
 * Markers responsible for displaying themselves
 * Markers show the actual data point frequency
+* More cable types for TDR
+
 ## 0.0.7:
 * Dark mode for nighttime analysis
 * An option for lines between points
