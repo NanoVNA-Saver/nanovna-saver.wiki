@@ -15,7 +15,6 @@
 * Quality factor display curves (X / R)
 * Automatic scaling of Polar Chart
 * Alternate interleaved multi-sweeping
-* Live sweeps
 * Live, interleaved sweeps
 * Admittance, Conductance/Susceptance readouts for markers
 
@@ -24,6 +23,7 @@
 * Markers responsible for displaying themselves
 * Markers show the actual data point frequency
 * More cable types for TDR
+* Live sweeps
 
 ## 0.0.7:
 * Dark mode for nighttime analysis
