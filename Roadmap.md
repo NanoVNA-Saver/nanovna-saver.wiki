@@ -17,6 +17,7 @@
 * Alternate interleaved multi-sweeping
 * Live, interleaved sweeps
 * Admittance, Conductance/Susceptance readouts for markers
+* Center and span controls
 
 ## 0.0.8
 * Saving of settings
