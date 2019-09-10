@@ -12,7 +12,7 @@
 * A Beginner's Guide to the app
 * Complex impedance display curve ( R+jX : Two curves)
 * Complex impedance divided by omega ( to evaluate µ'r and µ''r on unknow ferrite material)
-* Quality factor display curves (X / R)
+* Quality factor display curves (X / R) improved
 * Automatic scaling of Polar Chart
 * Alternate interleaved multi-sweeping
 * Live, interleaved sweeps
@@ -25,6 +25,7 @@
 * Markers show the actual data point frequency
 * More cable types for TDR
 * Live sweeps
+* Quality factor display curves (X / R) (First version)
 
 ## 0.0.7:
 * Dark mode for nighttime analysis
