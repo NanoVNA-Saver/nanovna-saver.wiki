@@ -21,6 +21,7 @@
 * Mouse-control for markers
 * New layout for marker data
 * Quality factor display curves (X / R) improved
+Impedance display automatic precision adjustment
 
 ## 0.0.8
 * Saving of settings
