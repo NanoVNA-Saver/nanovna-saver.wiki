@@ -11,7 +11,6 @@
 * A Beginner's Guide to the app
 * Complex impedance display curve ( R+jX : Two curves)
 * Complex impedance divided by omega ( to evaluate µ'r and µ''r on unknow ferrite material)
-* Quality factor display curves (X / R) improved
 * Automatic scaling of Polar Chart
 * Alternate interleaved multi-sweeping
 * Live, interleaved sweeps
@@ -21,6 +20,7 @@
 ## 0.0.9
 * Mouse-control for markers
 * New layout for marker data
+* Quality factor display curves (X / R) improved
 
 ## 0.0.8
 * Saving of settings
