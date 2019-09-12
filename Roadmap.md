@@ -1,6 +1,5 @@
 # Features planned
 * TDR window, including a graph of TDR response
-* Mouse-control for markers
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
 * Loading other types of Touchstone files
@@ -18,6 +17,10 @@
 * Live, interleaved sweeps
 * Admittance, Conductance/Susceptance readouts for markers
 * Center and span controls
+
+## 0.0.9
+* Mouse-control for markers
+* New layout for marker data
 
 ## 0.0.8
 * Saving of settings
