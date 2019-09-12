@@ -15,13 +15,13 @@
 * Alternate interleaved multi-sweeping
 * Live, interleaved sweeps
 * Admittance, Conductance/Susceptance readouts for markers
-* Center and span controls
 
 ## 0.0.9
 * Mouse-control for markers
 * New layout for marker data
 * Quality factor display curves (X / R) improved
-Impedance display automatic precision adjustment
+* Impedance display automatic precision adjustment
+* Center and span controls
 
 ## 0.0.8
 * Saving of settings
