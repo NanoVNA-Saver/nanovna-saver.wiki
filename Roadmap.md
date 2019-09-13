@@ -22,6 +22,7 @@
 * Quality factor display curves (X / R) improved
 * Impedance display automatic precision adjustment
 * Center and span controls
+* Parallel equivalent R & L/C
 
 ## 0.0.8
 * Saving of settings
