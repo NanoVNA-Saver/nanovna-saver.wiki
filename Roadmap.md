@@ -1,5 +1,4 @@
 # Features planned
-* TDR window, including a graph of TDR response
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
 * Loading other types of Touchstone files
@@ -24,6 +23,7 @@
 * Center and span controls
 * Parallel equivalent R & L/C
 * Support for high-resolution monitors
+* TDR window, including a graph of TDR response
 
 ## 0.0.8
 * Saving of settings
