@@ -1,10 +1,8 @@
 # Features planned
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
-* Loading other types of Touchstone files
 * Averaging of multiple readings
 * Statistical analysis of multiple readings
-* Customizable background/foreground colours
 * Customizable scaling of charts
 * Unwrap option for phase chart, to go beyond +/- 180
 * A Beginner's Guide to the app
@@ -14,6 +12,16 @@
 * Alternate interleaved multi-sweeping
 * Live, interleaved sweeps
 * Admittance, Conductance/Susceptance readouts for markers
+
+## 0.0.10
+* Customizable background/foreground colours
+* Adjustable font size
+* Loading of Magnitude-Angle Touchstone files
+* Debug logging (-d to enable, and/or -D <filename> to log to a file)
+* TDR readout in feet and inches
+* More settings are saved to the settings file
+* Bugfixes
+
 
 ## 0.0.9
 * Mouse-control for markers
