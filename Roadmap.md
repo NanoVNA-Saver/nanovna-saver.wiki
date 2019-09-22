@@ -1,17 +1,22 @@
 # Features planned
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
-* Averaging of multiple readings
 * Statistical analysis of multiple readings
 * Customizable scaling of charts
 * Unwrap option for phase chart, to go beyond +/- 180
 * A Beginner's Guide to the app
-* Complex impedance display curve ( R+jX : Two curves)
 * Complex impedance divided by omega ( to evaluate µ'r and µ''r on unknow ferrite material)
 * Automatic scaling of Polar Chart
 * Alternate interleaved multi-sweeping
 * Live, interleaved sweeps
 * Admittance, Conductance/Susceptance readouts for markers
+
+## 0.0.11
+* Averaging of multiple readings
+* Truncated mean averaging
+* Complex impedance display curve ( R+jX : Two curves)
+* Small screen improvements: Should fit on 1366x768
+* Bugfixes
 
 ## 0.0.10
 * Customizable background/foreground colours
