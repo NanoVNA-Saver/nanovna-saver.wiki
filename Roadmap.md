@@ -2,7 +2,7 @@
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
 * Statistical analysis of multiple readings
-* Customizable scaling of charts
+* Customizable scaling of charts (Further improvements)
 * Unwrap option for phase chart, to go beyond +/- 180
 * A Beginner's Guide to the app
 * Complex impedance divided by omega ( to evaluate µ'r and µ''r on unknow ferrite material)
@@ -10,9 +10,12 @@
 * Alternate interleaved multi-sweeping
 * Live, interleaved sweeps
 * Admittance, Conductance/Susceptance readouts for markers
-* Rescan button for serial ports
 * Complete dark mode skin
 * Linear/logarithmic frequency display in graphs
+
+## 0.0.12
+* Customizable scaling of charts (first version)
+* Rescan button for serial ports
 
 ## 0.0.11
 * Averaging of multiple readings
