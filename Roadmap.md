@@ -12,6 +12,8 @@
 * Admittance, Conductance/Susceptance readouts for markers
 * Complete dark mode skin
 * Linear/logarithmic frequency display in graphs
+* Compensate calibration for the length of the through adaptor
+* Compensate calibration for inductance of the load standard
 
 ## 0.0.12
 * Customizable scaling of charts (first version)
