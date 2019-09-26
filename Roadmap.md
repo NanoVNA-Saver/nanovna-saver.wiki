@@ -17,6 +17,7 @@
 
 ## 0.0.12
 * Customizable scaling of charts (first version)
+* Ensures X=0 is visible in R+jX graphs where relevant
 * Rescan button for serial ports
 
 ## 0.0.11
