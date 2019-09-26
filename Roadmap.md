@@ -14,6 +14,8 @@
 * Linear/logarithmic frequency display in graphs
 * Compensate calibration for the length of the through adaptor
 * Compensate calibration for inductance of the load standard
+* Set reference level for S21, as a "light" calibration.
+* Display ham bands (or other bands)
 
 ## 0.0.12
 * Customizable scaling of charts (first version)
