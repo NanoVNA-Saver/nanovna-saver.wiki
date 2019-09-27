@@ -21,6 +21,7 @@
 * Ensures X=0 is visible in R+jX graphs where relevant
 * Rescan button for serial ports
 * Display ham bands (or other bands)
+* Calibration assistant
 
 ## 0.0.11
 * Averaging of multiple readings
