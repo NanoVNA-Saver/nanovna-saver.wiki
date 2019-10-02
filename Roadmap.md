@@ -2,7 +2,7 @@
 * Fine-tuning markers using arrow keys
 * Readout of reference data for markers
 * Statistical analysis of multiple readings
-* Customizable scaling of charts (Further improvements)
+* Customizable scaling of charts (mouse control)
 * Unwrap option for phase chart, to go beyond +/- 180
 * A Beginner's Guide to the app
 * Complex impedance divided by omega ( to evaluate µ'r and µ''r on unknow ferrite material)
@@ -12,9 +12,17 @@
 * Admittance, Conductance/Susceptance readouts for markers
 * Complete dark mode skin
 * Linear/logarithmic frequency display in graphs
+* Set reference level for S21, as a "light" calibration.
+
+## 0.1.0
+* Stability and code quality improvements
+* Phase charts are now zoomable like the others
 * Compensate calibration for the length of the through adaptor
 * Compensate calibration for inductance of the load standard
-* Set reference level for S21, as a "light" calibration.
+* Savable calibration standard sets
+* Reworked calibration saves, and saved calibrations can now include notes
+* Better Touchstone support (RFSim99 should work now)
+* Saving of screenshots of charts from the right click menu
 
 ## 0.0.12
 * Customizable scaling of charts (first version)
